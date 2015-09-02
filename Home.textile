@@ -111,18 +111,13 @@ From Pete Sumskas:
 	
 </blockquote>
 
-For Rails 4+: 
-
-<blockquote>
-Add the following line of code to your <code>route.rb</code> file:
+For Rails 4+, add the following line of code to your <code>route.rb</code> file:
 
 <pre syntax="ruby">
 constraints(:id => /\w+(,\w+)*/) do
   resources :resource_name
 end
 </pre>
-
-</blockquote>
 
 <a name="dbs"></a>
 
