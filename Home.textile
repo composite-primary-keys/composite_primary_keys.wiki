@@ -118,7 +118,7 @@ Add the following line of code to your <code>route.rb</code> file:
 
 <pre syntax="ruby">
 constraints(:id => /\w+(,\w+)*/) do
-  resources :conversations
+  resources :resource_name
 end
 </pre>
 
